@@ -1,0 +1,26 @@
+# Godot 4 cache
+.godot/
+# --- Added before publishing: secrets, personal data, build output, binaries ---
+.DS_Store
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.pt
+*.onnx
+*.faiss
+*.zip
+*.apk
+*.aab
+*.log
+.venv/
+.venv*/
+venv/
+__pycache__/
+.idea/
+.vscode/
+.claude/
+builds/
+export/
