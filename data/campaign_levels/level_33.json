@@ -1,0 +1,68 @@
+{
+ "number": 33,
+ "name": "Fishing Village",
+ "difficulty": "hard",
+ "budget": 4280,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "assassin",
+  "berserker"
+ ],
+ "stance": "hold",
+ "theme": "coast",
+ "reward": 880,
+ "max_units": 209,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "house",
+   "x": 1130,
+   "y": 420,
+   "w": 110,
+   "h": 90
+  },
+  {
+   "type": "house",
+   "x": 1290,
+   "y": 560,
+   "w": 90,
+   "h": 110
+  },
+  {
+   "type": "house",
+   "x": 1120,
+   "y": 760,
+   "w": 100,
+   "h": 100
+  },
+  {
+   "type": "house",
+   "x": 1290,
+   "y": 930,
+   "w": 110,
+   "h": 90
+  },
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 1190,
+   "rx": 220,
+   "ry": 110
+  }
+ ],
+ "ambush": [
+  {
+   "id": "assassin",
+   "count": 8,
+   "x": 1200,
+   "y": 1190
+  }
+ ],
+ "briefing": "The nets are dry and the doors are open. Mind the trees to the south.",
+ "veteran": 0.89
+}

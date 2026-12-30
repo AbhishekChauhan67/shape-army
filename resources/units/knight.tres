@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "knight"
+display_name = "Knight"
+role = "Heavy melee"
+description = "Heavy armour and a heavy sword. Slow, so archers can wear it down."
+sort_order = 5
+shape = "pentagon"
+radius = 12.0
+outline = 0.28
+max_hp = 310.0
+speed = 48.0
+damage = 30.0
+attack_range = 13.0
+cooldown = 1.15
+detection = 170.0
+cost = 28
+unlock_level = 6
+cap = 8
+cap_every = 4
+branch = "infantry"
+bonus_vs = {"infantry": 1.1}
+block_melee = 0.2
+ability = "Heavy armour"

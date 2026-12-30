@@ -1,0 +1,103 @@
+{
+ "number": 30,
+ "name": "Crown of Shapes",
+ "difficulty": "hard",
+ "budget": 4550,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "commander",
+  "titan",
+  "catapult",
+  "frost_mage",
+  "medic",
+  "assassin",
+  "berserker",
+  "splitter",
+  "ranger"
+ ],
+ "stance": "march",
+ "theme": "dusk",
+ "reward": 1500,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1200,
+     -40
+    ],
+    [
+     1150,
+     200
+    ],
+    [
+     1220,
+     420
+    ]
+   ],
+   "width": 90,
+   "bridges": [
+    [
+     1165,
+     240
+    ]
+   ],
+   "fords": []
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1190,
+     980
+    ],
+    [
+     1230,
+     1180
+    ],
+    [
+     1190,
+     1420
+    ]
+   ],
+   "width": 140
+  },
+  {
+   "type": "jungle",
+   "x": 960,
+   "y": 1130,
+   "rx": 130,
+   "ry": 140
+  },
+  {
+   "type": "jungle",
+   "x": 1440,
+   "y": 300,
+   "rx": 130,
+   "ry": 140
+  },
+  {
+   "type": "hill",
+   "x": 1200,
+   "y": 700,
+   "rx": 130,
+   "ry": 150
+  },
+  {
+   "type": "mud",
+   "x": 1000,
+   "y": 420,
+   "rx": 100,
+   "ry": 100
+  }
+ ],
+ "ambush": [],
+ "briefing": "Every shape, every trick, one last field.",
+ "veteran": 0.72
+}

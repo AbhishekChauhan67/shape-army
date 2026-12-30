@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "cavalry"
+display_name = "Cavalry"
+role = "Fast attack"
+description = "Hits far harder at full gallop. Use it to flank archers and avoid spears."
+sort_order = 2
+shape = "diamond"
+radius = 11.0
+outline = 0.2
+max_hp = 165.0
+speed = 128.0
+damage = 20.0
+attack_range = 13.0
+cooldown = 1.0
+detection = 240.0
+cost = 22
+unlock_level = 2
+cap = 12
+cap_every = 3
+branch = "cavalry"
+bonus_vs = {"archer": 1.7}
+charge_bonus = 1.6
+ability = "Charge at full gallop"

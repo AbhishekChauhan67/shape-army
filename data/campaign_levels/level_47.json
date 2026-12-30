@@ -1,0 +1,76 @@
+{
+ "number": 47,
+ "name": "Smoke and Knives",
+ "difficulty": "hard",
+ "budget": 5140,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "assassin",
+  "berserker",
+  "ranger",
+  "medic"
+ ],
+ "stance": "march",
+ "theme": "ash",
+ "reward": 1280,
+ "max_units": 251,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "jungle",
+   "x": 1080,
+   "y": 480,
+   "rx": 120,
+   "ry": 120
+  },
+  {
+   "type": "jungle",
+   "x": 1320,
+   "y": 480,
+   "rx": 120,
+   "ry": 120
+  },
+  {
+   "type": "jungle",
+   "x": 1080,
+   "y": 920,
+   "rx": 120,
+   "ry": 120
+  },
+  {
+   "type": "jungle",
+   "x": 1320,
+   "y": 920,
+   "rx": 120,
+   "ry": 120
+  },
+  {
+   "type": "mud",
+   "x": 1200,
+   "y": 700,
+   "rx": 110,
+   "ry": 110
+  }
+ ],
+ "ambush": [
+  {
+   "id": "berserker",
+   "count": 12,
+   "x": 1320,
+   "y": 480
+  },
+  {
+   "id": "assassin",
+   "count": 10,
+   "x": 1320,
+   "y": 920
+  }
+ ],
+ "briefing": "Four thickets. At least two of them are breathing.",
+ "veteran": 1.22
+}

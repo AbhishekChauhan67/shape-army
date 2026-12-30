@@ -1,0 +1,67 @@
+{
+ "number": 16,
+ "name": "Burning Village",
+ "difficulty": "hard",
+ "budget": 2450,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "berserker",
+  "medic"
+ ],
+ "stance": "mixed",
+ "theme": "dusk",
+ "reward": 450,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "house",
+   "x": 1130,
+   "y": 420,
+   "w": 90,
+   "h": 70
+  },
+  {
+   "type": "house",
+   "x": 1260,
+   "y": 520,
+   "w": 70,
+   "h": 60
+  },
+  {
+   "type": "house",
+   "x": 1120,
+   "y": 680,
+   "w": 70,
+   "h": 70
+  },
+  {
+   "type": "house",
+   "x": 1280,
+   "y": 800,
+   "w": 90,
+   "h": 70
+  },
+  {
+   "type": "house",
+   "x": 1150,
+   "y": 950,
+   "w": 80,
+   "h": 60
+  },
+  {
+   "type": "rough",
+   "x": 1200,
+   "y": 700,
+   "rx": 240,
+   "ry": 360
+  }
+ ],
+ "ambush": [],
+ "briefing": "Streets break up big formations. Small groups fight better here.",
+ "veteran": 0.3
+}

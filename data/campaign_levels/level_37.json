@@ -1,0 +1,106 @@
+{
+ "number": 37,
+ "name": "Twin Rivers",
+ "difficulty": "hard",
+ "budget": 4530,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "frost_mage",
+  "splitter",
+  "ranger"
+ ],
+ "stance": "mixed",
+ "theme": "coast",
+ "reward": 1000,
+ "max_units": 221,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1090,
+     -40
+    ],
+    [
+     1040,
+     350
+    ],
+    [
+     1100,
+     700
+    ],
+    [
+     1050,
+     1080
+    ],
+    [
+     1090,
+     1440
+    ]
+   ],
+   "width": 80,
+   "bridges": [
+    [
+     1050,
+     400
+    ],
+    [
+     1070,
+     1000
+    ]
+   ],
+   "fords": []
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     1330,
+     -40
+    ],
+    [
+     1370,
+     350
+    ],
+    [
+     1310,
+     700
+    ],
+    [
+     1370,
+     1080
+    ],
+    [
+     1330,
+     1440
+    ]
+   ],
+   "width": 80,
+   "bridges": [
+    [
+     1330,
+     700
+    ]
+   ],
+   "fords": [
+    [
+     1365,
+     300
+    ],
+    [
+     1365,
+     1090
+    ]
+   ]
+  }
+ ],
+ "ambush": [],
+ "briefing": "Two rivers, and the bridges do not line up.",
+ "veteran": 1.04
+}

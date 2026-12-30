@@ -1,0 +1,38 @@
+{
+ "number": 2,
+ "name": "The Old Mill",
+ "difficulty": "easy",
+ "budget": 190,
+ "classes": [
+  "infantry",
+  "spearman"
+ ],
+ "stance": "march",
+ "theme": "meadow",
+ "reward": 90,
+ "obstacles": [],
+ "briefing": "The raiders have brought spears. Infantry beat spearmen one to one.",
+ "terrain": [
+  {
+   "type": "house",
+   "x": 1210,
+   "y": 400,
+   "w": 70,
+   "h": 60
+  },
+  {
+   "type": "house",
+   "x": 1300,
+   "y": 450,
+   "w": 54,
+   "h": 50
+  },
+  {
+   "type": "rough",
+   "x": 1200,
+   "y": 980,
+   "rx": 170,
+   "ry": 120
+  }
+ ]
+}

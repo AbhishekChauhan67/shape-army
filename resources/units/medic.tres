@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "medic"
+display_name = "Medic"
+role = "Healer"
+description = "Heals the most wounded soldier nearby and keeps away from the enemy. Barely fights."
+ability = "Heals allies"
+sort_order = 7
+shape = "cross"
+radius = 10.0
+max_hp = 85.0
+speed = 60.0
+damage = 6.0
+attack_range = 11.0
+cooldown = 1.0
+detection = 120.0
+cost = 20
+unlock_level = 10
+cap = 5
+cap_every = 5
+branch = "arcane"
+heal = 15.0
+heal_range = 110.0
+outline = 0.2

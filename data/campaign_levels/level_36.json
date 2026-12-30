@@ -1,0 +1,47 @@
+{
+ "number": 36,
+ "name": "The Long Causeway",
+ "difficulty": "hard",
+ "budget": 4950,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "titan",
+  "medic"
+ ],
+ "stance": "march",
+ "theme": "coast",
+ "reward": 970,
+ "max_units": 218,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "mud",
+   "x": 1200,
+   "y": 250,
+   "rx": 330,
+   "ry": 200
+  },
+  {
+   "type": "mud",
+   "x": 1200,
+   "y": 1150,
+   "rx": 330,
+   "ry": 200
+  },
+  {
+   "type": "jungle",
+   "x": 1000,
+   "y": 700,
+   "rx": 90,
+   "ry": 110
+  }
+ ],
+ "ambush": [],
+ "briefing": "Titans on a narrow road, with swamp on both sides.",
+ "veteran": 0.76
+}

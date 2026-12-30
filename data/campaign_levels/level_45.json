@@ -1,0 +1,52 @@
+{
+ "number": 45,
+ "name": "Hammer and Anvil",
+ "difficulty": "hard",
+ "budget": 5250,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "titan",
+  "commander",
+  "berserker"
+ ],
+ "stance": "march",
+ "theme": "ash",
+ "reward": 1220,
+ "max_units": 245,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "hill",
+   "x": 900,
+   "y": 700,
+   "rx": 120,
+   "ry": 200
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1200,
+     560
+    ],
+    [
+     1240,
+     700
+    ],
+    [
+     1200,
+     840
+    ]
+   ],
+   "width": 130
+  }
+ ],
+ "ambush": [],
+ "briefing": "The hill is yours. The rock in the middle is everybody's problem.",
+ "veteran": 0.9
+}

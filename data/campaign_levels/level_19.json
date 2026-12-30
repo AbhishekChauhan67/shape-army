@@ -1,0 +1,46 @@
+{
+ "number": 19,
+ "name": "Knives at Night",
+ "difficulty": "hard",
+ "budget": 2600,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "assassin",
+  "medic"
+ ],
+ "stance": "march",
+ "theme": "dusk",
+ "reward": 510,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 400,
+   "rx": 230,
+   "ry": 160
+  },
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 1000,
+   "rx": 230,
+   "ry": 160
+  },
+  {
+   "type": "house",
+   "x": 1200,
+   "y": 700,
+   "w": 90,
+   "h": 80
+  }
+ ],
+ "ambush": [],
+ "briefing": "Assassins are invisible until they strike. Keep spears beside your archers.",
+ "veteran": 0.4
+}

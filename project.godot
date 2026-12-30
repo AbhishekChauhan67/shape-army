@@ -1,34 +1,43 @@
-; Engine configuration file.
-; It's best edited using the editor UI and not directly,
-; since the parameters that go here are not all obvious.
-;
-; Format:
-;   [section] ; section goes between []
-;   param=value ; assign values to parameters
-
 config_version=5
-
-[animation]
-
-compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
-config/name="ShapeArmy"
-run/main_scene="res://main.tscn"
+config/name="Shape Legion"
+config/version="0.3.0"
+config/description="A 2D geometric army strategy game."
+run/main_scene="res://scenes/main_menu/main_menu.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/bg_color=Color(0.07, 0.09, 0.12, 1)
+boot_splash/show_image=false
+run/max_fps=120
+run/flush_stdout_on_print=true
+config/icon="res://assets/textures/icon.png"
+
+[autoload]
+
+EventManager="*res://scripts/core/event_manager.gd"
+SaveManager="*res://scripts/core/save_manager.gd"
+UpgradeManager="*res://scripts/economy/upgrade_manager.gd"
+EconomyManager="*res://scripts/economy/economy_manager.gd"
+GameManager="*res://scripts/core/game_manager.gd"
+AudioManager="*res://scripts/core/audio_manager.gd"
 
 [display]
 
-window/size/viewport_width=1280
-window/size/viewport_height=720
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/dpi/allow_hidpi=true
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
 
-[dotnet]
+[editor]
 
-project/assembly_name="ShapeArmy"
+movie_writer/mjpeg_quality=0.95
+movie_writer/video_quality=0.95
 
 [rendering]
 
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
-environment/defaults/default_clear_color=Color(0.12, 0.15, 0.12, 1)
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.07, 0.09, 0.12, 1)

@@ -1,0 +1,39 @@
+{
+ "number": 3,
+ "name": "Arrow Hill",
+ "difficulty": "easy",
+ "budget": 300,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer"
+ ],
+ "stance": "hold",
+ "theme": "autumn",
+ "reward": 110,
+ "obstacles": [
+  {
+   "x": 1300,
+   "y": 380,
+   "radius": 55,
+   "kind": "rock"
+  }
+ ],
+ "briefing": "They hold a hill with archers. Your new cavalry can reach them fast.",
+ "terrain": [
+  {
+   "type": "hill",
+   "x": 1650,
+   "y": 700,
+   "rx": 230,
+   "ry": 300
+  },
+  {
+   "type": "jungle",
+   "x": 1130,
+   "y": 1010,
+   "rx": 170,
+   "ry": 130
+  }
+ ]
+}

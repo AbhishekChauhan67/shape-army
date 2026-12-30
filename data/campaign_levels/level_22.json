@@ -1,0 +1,61 @@
+{
+ "number": 22,
+ "name": "Siege Road",
+ "difficulty": "hard",
+ "budget": 3250,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "catapult",
+  "medic",
+  "frost_mage"
+ ],
+ "stance": "march",
+ "theme": "dust",
+ "reward": 580,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "house",
+   "x": 1080,
+   "y": 330,
+   "w": 90,
+   "h": 80
+  },
+  {
+   "type": "house",
+   "x": 1300,
+   "y": 330,
+   "w": 90,
+   "h": 80
+  },
+  {
+   "type": "house",
+   "x": 1080,
+   "y": 1070,
+   "w": 90,
+   "h": 80
+  },
+  {
+   "type": "house",
+   "x": 1300,
+   "y": 1070,
+   "w": 90,
+   "h": 80
+  },
+  {
+   "type": "rough",
+   "x": 1200,
+   "y": 700,
+   "rx": 220,
+   "ry": 120
+  }
+ ],
+ "ambush": [],
+ "briefing": "Fast riders on the flanks reach the catapults first.",
+ "veteran": 0.42
+}

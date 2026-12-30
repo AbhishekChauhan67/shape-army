@@ -1,0 +1,82 @@
+{
+ "number": 20,
+ "name": "Warlord of the Wilds",
+ "difficulty": "hard",
+ "budget": 3000,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "commander",
+  "berserker",
+  "ranger",
+  "assassin",
+  "medic"
+ ],
+ "stance": "mixed",
+ "theme": "jungle",
+ "reward": 800,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1230,
+     -40
+    ],
+    [
+     1170,
+     360
+    ],
+    [
+     1230,
+     720
+    ],
+    [
+     1180,
+     1440
+    ]
+   ],
+   "width": 100,
+   "bridges": [
+    [
+     1185,
+     480
+    ],
+    [
+     1200,
+     960
+    ]
+   ],
+   "fords": []
+  },
+  {
+   "type": "jungle",
+   "x": 1450,
+   "y": 330,
+   "rx": 170,
+   "ry": 150
+  },
+  {
+   "type": "jungle",
+   "x": 1450,
+   "y": 1080,
+   "rx": 170,
+   "ry": 150
+  },
+  {
+   "type": "hill",
+   "x": 1700,
+   "y": 700,
+   "rx": 170,
+   "ry": 230
+  }
+ ],
+ "ambush": [],
+ "briefing": "The warlord waits behind the river with the best fighters of the wilds.",
+ "veteran": 0.44
+}

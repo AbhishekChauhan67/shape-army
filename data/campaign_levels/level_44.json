@@ -1,0 +1,76 @@
+{
+ "number": 44,
+ "name": "Molten Ford",
+ "difficulty": "hard",
+ "budget": 6520,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "titan",
+  "splitter",
+  "medic"
+ ],
+ "stance": "mixed",
+ "theme": "ash",
+ "reward": 1190,
+ "max_units": 242,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1160,
+     -40
+    ],
+    [
+     1230,
+     300
+    ],
+    [
+     1170,
+     700
+    ],
+    [
+     1240,
+     1100
+    ],
+    [
+     1180,
+     1440
+    ]
+   ],
+   "width": 100,
+   "bridges": [
+    [
+     1215,
+     250
+    ]
+   ],
+   "fords": [
+    [
+     1175,
+     700
+    ],
+    [
+     1235,
+     1110
+    ]
+   ]
+  },
+  {
+   "type": "mud",
+   "x": 1010,
+   "y": 1080,
+   "rx": 110,
+   "ry": 130
+  }
+ ],
+ "ambush": [],
+ "briefing": "Only one bridge stands, and it is far from where you want it.",
+ "veteran": 1.0
+}

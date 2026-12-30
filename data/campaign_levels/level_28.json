@@ -1,0 +1,75 @@
+{
+ "number": 28,
+ "name": "Heart of the Jungle",
+ "difficulty": "hard",
+ "budget": 4100,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "ranger",
+  "assassin",
+  "berserker",
+  "splitter"
+ ],
+ "stance": "march",
+ "theme": "jungle",
+ "reward": 740,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 250,
+   "rx": 320,
+   "ry": 180
+  },
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 1150,
+   "rx": 320,
+   "ry": 180
+  },
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 700,
+   "rx": 170,
+   "ry": 130
+  },
+  {
+   "type": "mud",
+   "x": 960,
+   "y": 700,
+   "rx": 90,
+   "ry": 130
+  },
+  {
+   "type": "mud",
+   "x": 1440,
+   "y": 700,
+   "rx": 90,
+   "ry": 130
+  }
+ ],
+ "ambush": [
+  {
+   "id": "splitter",
+   "count": 10,
+   "x": 1200,
+   "y": 260
+  },
+  {
+   "id": "ranger",
+   "count": 8,
+   "x": 1200,
+   "y": 1150
+  }
+ ],
+ "briefing": "Nothing is what it seems. Every tree may hide a blade.",
+ "veteran": 0.85
+}

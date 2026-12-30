@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "commander"
+display_name = "Commander"
+role = "Support"
+description = "Nearby allies deal 20% more damage. Other formations can follow it."
+sort_order = 6
+shape = "star"
+radius = 13.0
+outline = 0.2
+max_hp = 320.0
+speed = 60.0
+damage = 26.0
+attack_range = 13.0
+cooldown = 1.0
+detection = 170.0
+cost = 50
+unlock_level = 8
+cap = 1
+cap_every = 10
+branch = "infantry"
+bonus_vs = {}
+aura_radius = 150.0
+aura_damage = 0.2
+ability = "Inspires allies nearby"

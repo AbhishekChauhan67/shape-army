@@ -1,0 +1,66 @@
+{
+ "number": 17,
+ "name": "Glass River",
+ "difficulty": "hard",
+ "budget": 2270,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "frost_mage"
+ ],
+ "stance": "march",
+ "theme": "snow",
+ "reward": 470,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1180,
+     -40
+    ],
+    [
+     1230,
+     350
+    ],
+    [
+     1160,
+     700
+    ],
+    [
+     1230,
+     1050
+    ],
+    [
+     1180,
+     1440
+    ]
+   ],
+   "width": 100,
+   "bridges": [
+    [
+     1160,
+     700
+    ]
+   ],
+   "fords": [
+    [
+     1220,
+     270
+    ],
+    [
+     1220,
+     1130
+    ]
+   ]
+  }
+ ],
+ "ambush": [],
+ "briefing": "Frost mages slow whatever they hit. Being slowed in a ford is a bad way to die.",
+ "veteran": 0.3
+}

@@ -1,0 +1,40 @@
+{
+ "number": 5,
+ "name": "Broken Pines",
+ "difficulty": "normal",
+ "budget": 590,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry"
+ ],
+ "stance": "mixed",
+ "theme": "autumn",
+ "reward": 170,
+ "obstacles": [
+  {
+   "x": 1400,
+   "y": 430,
+   "radius": 50,
+   "kind": "trees"
+  }
+ ],
+ "briefing": "Soldiers in the jungle cannot be seen until you are close. Hide some of yours there.",
+ "terrain": [
+  {
+   "type": "jungle",
+   "x": 1080,
+   "y": 470,
+   "rx": 190,
+   "ry": 150
+  },
+  {
+   "type": "jungle",
+   "x": 1270,
+   "y": 950,
+   "rx": 200,
+   "ry": 150
+  }
+ ]
+}

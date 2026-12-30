@@ -1,0 +1,54 @@
+{
+ "number": 43,
+ "name": "Widow Forest",
+ "difficulty": "hard",
+ "budget": 4890,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "assassin",
+  "ranger",
+  "medic"
+ ],
+ "stance": "march",
+ "theme": "ash",
+ "reward": 1160,
+ "max_units": 239,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 330,
+   "rx": 250,
+   "ry": 210
+  },
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 1070,
+   "rx": 250,
+   "ry": 210
+  }
+ ],
+ "ambush": [
+  {
+   "id": "assassin",
+   "count": 10,
+   "x": 1200,
+   "y": 330
+  },
+  {
+   "id": "assassin",
+   "count": 10,
+   "x": 1200,
+   "y": 1070
+  }
+ ],
+ "briefing": "Two dead woods and one open road. It is a trap. Is it?",
+ "veteran": 1.2
+}

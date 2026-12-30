@@ -1,0 +1,53 @@
+{
+ "number": 18,
+ "name": "Fog Hollow",
+ "difficulty": "hard",
+ "budget": 2650,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "frost_mage",
+  "ranger"
+ ],
+ "stance": "hold",
+ "theme": "jungle",
+ "reward": 490,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 700,
+   "rx": 190,
+   "ry": 260
+  },
+  {
+   "type": "mud",
+   "x": 1200,
+   "y": 210,
+   "rx": 260,
+   "ry": 130
+  },
+  {
+   "type": "mud",
+   "x": 1200,
+   "y": 1190,
+   "rx": 260,
+   "ry": 130
+  }
+ ],
+ "ambush": [
+  {
+   "id": "berserker",
+   "count": 10,
+   "x": 1200,
+   "y": 700
+  }
+ ],
+ "briefing": "The dry way leads straight through the trees.",
+ "veteran": 0.36
+}

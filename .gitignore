@@ -24,3 +24,6 @@ __pycache__/
 .claude/
 builds/
 export/
+
+# Screenshots of other games, kept locally as reference only
+ref/

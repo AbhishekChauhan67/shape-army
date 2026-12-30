@@ -1,0 +1,77 @@
+{
+ "number": 46,
+ "name": "Ruins of the Legion",
+ "difficulty": "hard",
+ "budget": 6250,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "catapult",
+  "assassin",
+  "frost_mage",
+  "splitter"
+ ],
+ "stance": "hold",
+ "theme": "ash",
+ "reward": 1250,
+ "max_units": 248,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "house",
+   "x": 1100,
+   "y": 300,
+   "w": 100,
+   "h": 100
+  },
+  {
+   "type": "house",
+   "x": 1300,
+   "y": 420,
+   "w": 120,
+   "h": 80
+  },
+  {
+   "type": "house",
+   "x": 1120,
+   "y": 620,
+   "w": 80,
+   "h": 120
+  },
+  {
+   "type": "house",
+   "x": 1300,
+   "y": 780,
+   "w": 80,
+   "h": 120
+  },
+  {
+   "type": "house",
+   "x": 1110,
+   "y": 980,
+   "w": 120,
+   "h": 80
+  },
+  {
+   "type": "house",
+   "x": 1290,
+   "y": 1120,
+   "w": 100,
+   "h": 100
+  },
+  {
+   "type": "rough",
+   "x": 1200,
+   "y": 700,
+   "rx": 200,
+   "ry": 480
+  }
+ ],
+ "ambush": [],
+ "briefing": "An army like yours came here once. These were its walls.",
+ "veteran": 0.97
+}

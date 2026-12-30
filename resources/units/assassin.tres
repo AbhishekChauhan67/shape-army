@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "assassin"
+display_name = "Assassin"
+role = "Infiltrator"
+description = "Invisible until it strikes. Slips past the line to kill archers, mages, medics and catapults."
+ability = "Stealth, deadly first strike"
+sort_order = 11
+shape = "kite"
+radius = 9.5
+max_hp = 95.0
+speed = 100.0
+damage = 20.0
+attack_range = 12.0
+cooldown = 0.9
+detection = 300.0
+cost = 26
+unlock_level = 18
+cap = 8
+cap_every = 5
+branch = "elite"
+bonus_vs = {"archer": 1.6, "ranger": 1.5, "frost_mage": 1.7, "medic": 1.7, "catapult": 2.2, "commander": 1.6}
+stealth = true
+ambush = 0.8
+hunter = true
+outline = 0.2

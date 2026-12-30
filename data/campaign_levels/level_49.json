@@ -1,0 +1,107 @@
+{
+ "number": 49,
+ "name": "The Last Wall",
+ "difficulty": "hard",
+ "budget": 6700,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "commander",
+  "catapult",
+  "titan",
+  "frost_mage",
+  "medic",
+  "splitter"
+ ],
+ "stance": "hold",
+ "theme": "ash",
+ "reward": 1340,
+ "max_units": 257,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1130,
+     -40
+    ],
+    [
+     1090,
+     350
+    ],
+    [
+     1140,
+     700
+    ],
+    [
+     1090,
+     1050
+    ],
+    [
+     1130,
+     1440
+    ]
+   ],
+   "width": 90,
+   "bridges": [
+    [
+     1095,
+     400
+    ],
+    [
+     1095,
+     1000
+    ]
+   ],
+   "fords": [
+    [
+     1140,
+     700
+    ]
+   ]
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1330,
+     -20
+    ],
+    [
+     1350,
+     240
+    ]
+   ],
+   "width": 110
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1350,
+     1160
+    ],
+    [
+     1330,
+     1420
+    ]
+   ],
+   "width": 110
+  },
+  {
+   "type": "hill",
+   "x": 1660,
+   "y": 700,
+   "rx": 150,
+   "ry": 260
+  }
+ ],
+ "ambush": [],
+ "briefing": "A river, a wall of rock and a hill. They saved the best ground for last.",
+ "veteran": 1.02
+}

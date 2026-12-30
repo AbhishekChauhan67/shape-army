@@ -1,0 +1,82 @@
+{
+ "number": 38,
+ "name": "Mangrove Maze",
+ "difficulty": "hard",
+ "budget": 4590,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "ranger",
+  "assassin",
+  "berserker"
+ ],
+ "stance": "march",
+ "theme": "jungle",
+ "reward": 1030,
+ "max_units": 224,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 250,
+   "rx": 180,
+   "ry": 150
+  },
+  {
+   "type": "jungle",
+   "x": 1110,
+   "y": 620,
+   "rx": 140,
+   "ry": 120
+  },
+  {
+   "type": "jungle",
+   "x": 1330,
+   "y": 800,
+   "rx": 140,
+   "ry": 120
+  },
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 1160,
+   "rx": 180,
+   "ry": 150
+  },
+  {
+   "type": "mud",
+   "x": 1200,
+   "y": 430,
+   "rx": 160,
+   "ry": 70
+  },
+  {
+   "type": "mud",
+   "x": 1210,
+   "y": 980,
+   "rx": 160,
+   "ry": 70
+  }
+ ],
+ "ambush": [
+  {
+   "id": "berserker",
+   "count": 10,
+   "x": 1200,
+   "y": 250
+  },
+  {
+   "id": "ranger",
+   "count": 8,
+   "x": 1200,
+   "y": 1160
+  }
+ ],
+ "briefing": "You will hear them before you see them. Slightly.",
+ "veteran": 1.08
+}

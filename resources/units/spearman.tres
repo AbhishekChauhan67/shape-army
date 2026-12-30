@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "spearman"
+display_name = "Spearman"
+role = "Anti-cavalry"
+description = "Long reach. Cancels cavalry charges and wounds the rider."
+sort_order = 1
+shape = "square"
+radius = 9.0
+outline = 0.2
+max_hp = 108.0
+speed = 52.0
+damage = 10.5
+attack_range = 22.0
+cooldown = 1.0
+detection = 170.0
+cost = 12
+unlock_level = 1
+cap = 20
+cap_every = 2
+branch = "infantry"
+bonus_vs = {"cavalry": 2.3}
+braced = true
+ability = "Braced against charges"

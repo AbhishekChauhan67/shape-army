@@ -1,0 +1,45 @@
+{
+ "number": 13,
+ "name": "The Sinking Field",
+ "difficulty": "normal",
+ "budget": 2050,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "ranger"
+ ],
+ "stance": "march",
+ "theme": "jungle",
+ "reward": 380,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "mud",
+   "x": 1180,
+   "y": 420,
+   "rx": 280,
+   "ry": 200
+  },
+  {
+   "type": "mud",
+   "x": 1220,
+   "y": 980,
+   "rx": 280,
+   "ry": 200
+  },
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 700,
+   "rx": 130,
+   "ry": 70
+  }
+ ],
+ "ambush": [],
+ "briefing": "Rangers cross mud at full speed. Your knights do not. Go round it.",
+ "veteran": 0.19
+}

@@ -1,0 +1,47 @@
+{
+ "number": 31,
+ "name": "Salt Marsh",
+ "difficulty": "hard",
+ "budget": 4160,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "ranger",
+  "medic"
+ ],
+ "stance": "march",
+ "theme": "coast",
+ "reward": 820,
+ "max_units": 203,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "mud",
+   "x": 1200,
+   "y": 330,
+   "rx": 260,
+   "ry": 170
+  },
+  {
+   "type": "mud",
+   "x": 1200,
+   "y": 1070,
+   "rx": 260,
+   "ry": 170
+  },
+  {
+   "type": "rough",
+   "x": 1200,
+   "y": 700,
+   "rx": 150,
+   "ry": 140
+  }
+ ],
+ "ambush": [],
+ "briefing": "The dry strip in the middle is narrow. Whoever holds it decides who wades.",
+ "veteran": 0.81
+}

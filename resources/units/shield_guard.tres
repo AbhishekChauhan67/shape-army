@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "shield_guard"
+display_name = "Shield Guard"
+role = "Tank"
+description = "Blocks frontal damage and shields nearby troops. Deals little damage."
+sort_order = 4
+shape = "hexagon"
+radius = 11.5
+outline = 0.32
+max_hp = 240.0
+speed = 44.0
+damage = 7.5
+attack_range = 11.0
+cooldown = 1.0
+detection = 150.0
+cost = 20
+unlock_level = 5
+cap = 10
+cap_every = 3
+branch = "infantry"
+bonus_vs = {}
+block_melee = 0.35
+block_projectile = 0.6
+aura_radius = 70.0
+aura_protection = 0.2
+ability = "Shields its neighbours"

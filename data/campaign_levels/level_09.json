@@ -1,0 +1,59 @@
+{
+ "number": 9,
+ "name": "Frozen Gate",
+ "difficulty": "hard",
+ "budget": 1500,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "commander"
+ ],
+ "stance": "mixed",
+ "theme": "snow",
+ "reward": 330,
+ "obstacles": [],
+ "briefing": "A commander strengthens everyone nearby. Break through to the star.",
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1170,
+     -40
+    ],
+    [
+     1210,
+     300
+    ],
+    [
+     1160,
+     700
+    ],
+    [
+     1210,
+     1100
+    ],
+    [
+     1180,
+     1440
+    ]
+   ],
+   "width": 100,
+   "bridges": [
+    [
+     1185,
+     480
+    ],
+    [
+     1180,
+     900
+    ]
+   ],
+   "fords": []
+  }
+ ]
+}

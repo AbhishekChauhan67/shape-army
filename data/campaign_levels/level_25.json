@@ -1,0 +1,76 @@
+{
+ "number": 25,
+ "name": "White Teeth",
+ "difficulty": "hard",
+ "budget": 3750,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "berserker",
+  "frost_mage",
+  "medic"
+ ],
+ "stance": "march",
+ "theme": "snow",
+ "reward": 650,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1100,
+     260
+    ],
+    [
+     1180,
+     330
+    ],
+    [
+     1300,
+     300
+    ]
+   ],
+   "width": 130
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1100,
+     1130
+    ],
+    [
+     1200,
+     1060
+    ],
+    [
+     1310,
+     1120
+    ]
+   ],
+   "width": 130
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1180,
+     660
+    ],
+    [
+     1230,
+     740
+    ]
+   ],
+   "width": 120
+  }
+ ],
+ "ambush": [],
+ "briefing": "Three peaks, four passes. Guess which one they use.",
+ "veteran": 0.48
+}

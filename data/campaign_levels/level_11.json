@@ -1,0 +1,50 @@
+{
+ "number": 11,
+ "name": "Green Hell",
+ "difficulty": "normal",
+ "budget": 2000,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "medic"
+ ],
+ "stance": "march",
+ "theme": "jungle",
+ "reward": 340,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 350,
+   "rx": 280,
+   "ry": 200
+  },
+  {
+   "type": "jungle",
+   "x": 1180,
+   "y": 1050,
+   "rx": 300,
+   "ry": 200
+  },
+  {
+   "type": "jungle",
+   "x": 760,
+   "y": 700,
+   "rx": 120,
+   "ry": 140
+  }
+ ],
+ "ambush": [
+  {
+   "id": "infantry",
+   "count": 12,
+   "x": 1180,
+   "y": 360
+  }
+ ],
+ "briefing": "Medics keep them on their feet, and more wait among the trees. Scout before you commit.",
+ "veteran": 0.12
+}

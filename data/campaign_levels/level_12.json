@@ -1,0 +1,75 @@
+{
+ "number": 12,
+ "name": "Two Bridges",
+ "difficulty": "normal",
+ "budget": 2080,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "medic"
+ ],
+ "stance": "mixed",
+ "theme": "meadow",
+ "reward": 360,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1240,
+     -40
+    ],
+    [
+     1180,
+     330
+    ],
+    [
+     1240,
+     700
+    ],
+    [
+     1180,
+     1080
+    ],
+    [
+     1240,
+     1440
+    ]
+   ],
+   "width": 110,
+   "bridges": [
+    [
+     1195,
+     380
+    ],
+    [
+     1195,
+     1010
+    ]
+   ],
+   "fords": []
+  },
+  {
+   "type": "house",
+   "x": 1480,
+   "y": 300,
+   "w": 70,
+   "h": 60
+  },
+  {
+   "type": "house",
+   "x": 1560,
+   "y": 1120,
+   "w": 70,
+   "h": 60
+  }
+ ],
+ "ambush": [],
+ "briefing": "No fords here. Take one bridge in force or split them over both.",
+ "veteran": 0.15
+}

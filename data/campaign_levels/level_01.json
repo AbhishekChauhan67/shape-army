@@ -1,0 +1,14 @@
+{
+  "number": 1,
+  "name": "First Steps",
+  "difficulty": "easy",
+  "budget": 90,
+  "classes": [
+    "infantry"
+  ],
+  "stance": "march",
+  "theme": "meadow",
+  "reward": 70,
+  "obstacles": [],
+  "briefing": "A small band of raiders blocks the road. Paint a line of infantry and march."
+}

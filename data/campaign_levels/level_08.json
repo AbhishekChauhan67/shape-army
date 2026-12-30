@@ -1,0 +1,42 @@
+{
+ "number": 8,
+ "name": "Winter March",
+ "difficulty": "hard",
+ "budget": 1150,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight"
+ ],
+ "stance": "march",
+ "theme": "snow",
+ "reward": 280,
+ "obstacles": [],
+ "briefing": "Their riders will circle behind you. Leave spears near your archers.",
+ "terrain": [
+  {
+   "type": "jungle",
+   "x": 1200,
+   "y": 700,
+   "rx": 130,
+   "ry": 170
+  },
+  {
+   "type": "rough",
+   "x": 1200,
+   "y": 230,
+   "rx": 230,
+   "ry": 150
+  },
+  {
+   "type": "rough",
+   "x": 1200,
+   "y": 1170,
+   "rx": 230,
+   "ry": 150
+  }
+ ]
+}

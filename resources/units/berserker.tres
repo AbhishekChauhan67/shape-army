@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "berserker"
+display_name = "Berserker"
+role = "Shock melee"
+description = "The more it bleeds, the harder and faster it strikes. Finish it quickly or shoot it down."
+ability = "Rage when wounded"
+sort_order = 9
+shape = "chevron"
+radius = 10.5
+max_hp = 135.0
+speed = 80.0
+damage = 14.0
+attack_range = 12.0
+cooldown = 0.85
+detection = 200.0
+cost = 20
+unlock_level = 14
+cap = 10
+cap_every = 4
+branch = "elite"
+bonus_vs = {"spearman": 1.2, "shield_guard": 1.3}
+rage = 0.9
+outline = 0.2

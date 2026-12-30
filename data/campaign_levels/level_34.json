@@ -1,0 +1,77 @@
+{
+ "number": 34,
+ "name": "Smugglers Cove",
+ "difficulty": "hard",
+ "budget": 4340,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "assassin",
+  "ranger",
+  "splitter"
+ ],
+ "stance": "march",
+ "theme": "coast",
+ "reward": 910,
+ "max_units": 212,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1330,
+     -40
+    ],
+    [
+     1280,
+     260
+    ],
+    [
+     1130,
+     420
+    ],
+    [
+     1090,
+     560
+    ]
+   ],
+   "width": 100,
+   "bridges": [
+    [
+     1230,
+     320
+    ]
+   ],
+   "fords": []
+  },
+  {
+   "type": "jungle",
+   "x": 1220,
+   "y": 900,
+   "rx": 200,
+   "ry": 150
+  },
+  {
+   "type": "rough",
+   "x": 1210,
+   "y": 1230,
+   "rx": 240,
+   "ry": 90
+  }
+ ],
+ "ambush": [
+  {
+   "id": "ranger",
+   "count": 10,
+   "x": 1220,
+   "y": 900
+  }
+ ],
+ "briefing": "The river only covers half the field. So does their honesty.",
+ "veteran": 0.9
+}

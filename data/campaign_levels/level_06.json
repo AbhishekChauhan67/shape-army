@@ -1,0 +1,33 @@
+{
+ "number": 6,
+ "name": "The Shield Wall",
+ "difficulty": "normal",
+ "budget": 770,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "shield_guard"
+ ],
+ "stance": "hold",
+ "theme": "dust",
+ "reward": 210,
+ "obstacles": [
+  {
+   "x": 1200,
+   "y": 700,
+   "radius": 60,
+   "kind": "rock"
+  }
+ ],
+ "briefing": "Shield guards soak up frontal attacks. Go round them.",
+ "terrain": [
+  {
+   "type": "rough",
+   "x": 1200,
+   "y": 700,
+   "rx": 150,
+   "ry": 330
+  }
+ ]
+}

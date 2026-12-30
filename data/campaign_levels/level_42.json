@@ -1,0 +1,82 @@
+{
+ "number": 42,
+ "name": "The Black Teeth",
+ "difficulty": "hard",
+ "budget": 6250,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "catapult",
+  "frost_mage"
+ ],
+ "stance": "hold",
+ "theme": "ash",
+ "reward": 1130,
+ "max_units": 236,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1180,
+     170
+    ],
+    [
+     1230,
+     320
+    ]
+   ],
+   "width": 120
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1160,
+     520
+    ],
+    [
+     1220,
+     640
+    ]
+   ],
+   "width": 120
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1230,
+     820
+    ],
+    [
+     1170,
+     950
+    ]
+   ],
+   "width": 120
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1200,
+     1130
+    ],
+    [
+     1220,
+     1280
+    ]
+   ],
+   "width": 120
+  }
+ ],
+ "ambush": [],
+ "briefing": "Five gaps in the rock. They can only watch so many.",
+ "veteran": 0.95
+}

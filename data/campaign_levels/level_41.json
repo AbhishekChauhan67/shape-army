@@ -1,0 +1,61 @@
+{
+ "number": 41,
+ "name": "Cinder Road",
+ "difficulty": "hard",
+ "budget": 4770,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "berserker",
+  "splitter"
+ ],
+ "stance": "march",
+ "theme": "ash",
+ "reward": 1100,
+ "max_units": 233,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "rough",
+   "x": 1200,
+   "y": 700,
+   "rx": 260,
+   "ry": 420
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1170,
+     -20
+    ],
+    [
+     1230,
+     150
+    ]
+   ],
+   "width": 120
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1230,
+     1260
+    ],
+    [
+     1180,
+     1420
+    ]
+   ],
+   "width": 120
+  }
+ ],
+ "ambush": [],
+ "briefing": "Everything here has burned once already.",
+ "veteran": 1.17
+}

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "infantry"
+display_name = "Infantry"
+role = "Basic melee"
+description = "Balanced, cheap foot soldiers. Good against spearmen, weak to nothing in particular."
+sort_order = 0
+shape = "circle"
+radius = 9.0
+outline = 0.2
+max_hp = 100.0
+speed = 62.0
+damage = 11.0
+attack_range = 11.0
+cooldown = 0.85
+detection = 180.0
+cost = 10
+unlock_level = 0
+cap = 30
+cap_every = 2
+branch = "infantry"
+bonus_vs = {"spearman": 1.25}
+ability = "Cheap and steady"

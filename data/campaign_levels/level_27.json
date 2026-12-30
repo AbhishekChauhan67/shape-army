@@ -1,0 +1,81 @@
+{
+ "number": 27,
+ "name": "Rain of Stone",
+ "difficulty": "hard",
+ "budget": 4590,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "catapult",
+  "assassin",
+  "titan"
+ ],
+ "stance": "hold",
+ "theme": "highland",
+ "reward": 710,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1150,
+     -40
+    ],
+    [
+     1240,
+     330
+    ],
+    [
+     1160,
+     700
+    ],
+    [
+     1240,
+     1070
+    ],
+    [
+     1150,
+     1440
+    ]
+   ],
+   "width": 100,
+   "bridges": [
+    [
+     1220,
+     280
+    ],
+    [
+     1165,
+     700
+    ],
+    [
+     1220,
+     1120
+    ]
+   ],
+   "fords": []
+  },
+  {
+   "type": "hill",
+   "x": 1700,
+   "y": 450,
+   "rx": 150,
+   "ry": 150
+  },
+  {
+   "type": "hill",
+   "x": 1700,
+   "y": 950,
+   "rx": 150,
+   "ry": 150
+  }
+ ],
+ "ambush": [],
+ "briefing": "Their catapults sit on high ground behind the water. Keep moving.",
+ "veteran": 0.71
+}

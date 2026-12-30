@@ -1,0 +1,48 @@
+{
+ "number": 35,
+ "name": "Lighthouse Hill",
+ "difficulty": "hard",
+ "budget": 5260,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "catapult",
+  "commander",
+  "medic"
+ ],
+ "stance": "hold",
+ "theme": "coast",
+ "reward": 940,
+ "max_units": 215,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "hill",
+   "x": 1560,
+   "y": 700,
+   "rx": 190,
+   "ry": 260
+  },
+  {
+   "type": "house",
+   "x": 1600,
+   "y": 700,
+   "w": 60,
+   "h": 60
+  },
+  {
+   "type": "rough",
+   "x": 1230,
+   "y": 700,
+   "rx": 130,
+   "ry": 300
+  }
+ ],
+ "ambush": [],
+ "briefing": "Catapults on a hill. Get up there before they find their range.",
+ "veteran": 0.8
+}

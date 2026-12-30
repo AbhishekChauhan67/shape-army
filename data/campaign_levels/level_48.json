@@ -1,0 +1,78 @@
+{
+ "number": 48,
+ "name": "Stonefall",
+ "difficulty": "hard",
+ "budget": 6100,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "catapult",
+  "titan",
+  "ranger",
+  "medic"
+ ],
+ "stance": "mixed",
+ "theme": "ash",
+ "reward": 1310,
+ "max_units": 254,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1200,
+     -20
+    ],
+    [
+     1170,
+     220
+    ],
+    [
+     1230,
+     440
+    ]
+   ],
+   "width": 140
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1230,
+     960
+    ],
+    [
+     1170,
+     1180
+    ],
+    [
+     1200,
+     1420
+    ]
+   ],
+   "width": 140
+  },
+  {
+   "type": "hill",
+   "x": 1620,
+   "y": 700,
+   "rx": 170,
+   "ry": 240
+  },
+  {
+   "type": "rough",
+   "x": 1200,
+   "y": 700,
+   "rx": 130,
+   "ry": 200
+  }
+ ],
+ "ambush": [],
+ "briefing": "One pass, one hill, and a great many stones in the air.",
+ "veteran": 0.98
+}

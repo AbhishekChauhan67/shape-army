@@ -1,0 +1,60 @@
+{
+ "number": 21,
+ "name": "Iron Pass",
+ "difficulty": "hard",
+ "budget": 3300,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "catapult"
+ ],
+ "stance": "hold",
+ "theme": "highland",
+ "reward": 560,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1200,
+     -20
+    ],
+    [
+     1160,
+     240
+    ],
+    [
+     1230,
+     500
+    ]
+   ],
+   "width": 170
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1230,
+     900
+    ],
+    [
+     1160,
+     1160
+    ],
+    [
+     1200,
+     1420
+    ]
+   ],
+   "width": 170
+  }
+ ],
+ "ambush": [],
+ "briefing": "Catapults lob rocks over the mountains. Do not stand in a crowd.",
+ "veteran": 0.42
+}

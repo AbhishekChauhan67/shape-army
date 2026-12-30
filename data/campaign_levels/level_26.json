@@ -1,0 +1,45 @@
+{
+ "number": 26,
+ "name": "The Colossus",
+ "difficulty": "hard",
+ "budget": 4150,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "titan"
+ ],
+ "stance": "march",
+ "theme": "dust",
+ "reward": 680,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "mud",
+   "x": 1160,
+   "y": 700,
+   "rx": 170,
+   "ry": 230
+  },
+  {
+   "type": "rough",
+   "x": 1200,
+   "y": 200,
+   "rx": 260,
+   "ry": 120
+  },
+  {
+   "type": "rough",
+   "x": 1200,
+   "y": 1200,
+   "rx": 260,
+   "ry": 120
+  }
+ ],
+ "ambush": [],
+ "briefing": "Titans crush whole ranks at once. Mud and ice slow even a giant.",
+ "veteran": 0.58
+}

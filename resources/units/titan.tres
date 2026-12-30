@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "titan"
+display_name = "Titan"
+role = "Colossus"
+description = "A walking fortress. Every blow hits a whole group and throws it back. Slow it, or shoot it from afar."
+ability = "Crushing area blows"
+sort_order = 14
+shape = "octagon"
+radius = 20.0
+max_hp = 1000.0
+speed = 38.0
+damage = 46.0
+attack_range = 16.0
+cooldown = 1.6
+detection = 190.0
+cost = 110
+unlock_level = 25
+cap = 2
+cap_every = 5
+branch = "elite"
+splash = 36.0
+knockback = 14.0
+block_projectile = 0.15
+outline = 0.2

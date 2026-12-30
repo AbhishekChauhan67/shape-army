@@ -1,0 +1,103 @@
+{
+ "number": 50,
+ "name": "Emperor of Shapes",
+ "difficulty": "hard",
+ "budget": 5950,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "commander",
+  "titan",
+  "catapult",
+  "frost_mage",
+  "medic",
+  "assassin",
+  "berserker",
+  "splitter",
+  "ranger"
+ ],
+ "stance": "march",
+ "theme": "ash",
+ "reward": 2400,
+ "max_units": 260,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1200,
+     -20
+    ],
+    [
+     1230,
+     200
+    ]
+   ],
+   "width": 130
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1230,
+     1200
+    ],
+    [
+     1200,
+     1420
+    ]
+   ],
+   "width": 130
+  },
+  {
+   "type": "jungle",
+   "x": 1130,
+   "y": 400,
+   "rx": 120,
+   "ry": 110
+  },
+  {
+   "type": "jungle",
+   "x": 1130,
+   "y": 1000,
+   "rx": 120,
+   "ry": 110
+  },
+  {
+   "type": "hill",
+   "x": 1200,
+   "y": 700,
+   "rx": 130,
+   "ry": 130
+  },
+  {
+   "type": "mud",
+   "x": 1420,
+   "y": 420,
+   "rx": 100,
+   "ry": 90
+  },
+  {
+   "type": "mud",
+   "x": 1420,
+   "y": 980,
+   "rx": 100,
+   "ry": 90
+  }
+ ],
+ "ambush": [
+  {
+   "id": "assassin",
+   "count": 8,
+   "x": 1130,
+   "y": 400
+  }
+ ],
+ "briefing": "Fifty fields behind you. One legion in front. Finish it.",
+ "veteran": 0.92
+}

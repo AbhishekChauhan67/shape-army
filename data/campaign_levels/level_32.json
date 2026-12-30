@@ -1,0 +1,67 @@
+{
+ "number": 32,
+ "name": "Three Fords",
+ "difficulty": "hard",
+ "budget": 4850,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "frost_mage",
+  "catapult"
+ ],
+ "stance": "mixed",
+ "theme": "coast",
+ "reward": 850,
+ "max_units": 206,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1210,
+     -40
+    ],
+    [
+     1160,
+     350
+    ],
+    [
+     1240,
+     700
+    ],
+    [
+     1170,
+     1050
+    ],
+    [
+     1210,
+     1440
+    ]
+   ],
+   "width": 110,
+   "bridges": [],
+   "fords": [
+    [
+     1165,
+     330
+    ],
+    [
+     1240,
+     700
+    ],
+    [
+     1170,
+     1060
+    ]
+   ]
+  }
+ ],
+ "ambush": [],
+ "briefing": "No bridges here. Everybody crosses slowly, under fire.",
+ "veteran": 0.72
+}

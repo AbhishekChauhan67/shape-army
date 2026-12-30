@@ -1,0 +1,61 @@
+{
+ "number": 4,
+ "name": "River Crossing",
+ "difficulty": "normal",
+ "budget": 430,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry"
+ ],
+ "stance": "march",
+ "theme": "meadow",
+ "reward": 140,
+ "obstacles": [],
+ "briefing": "Cross at a bridge or wade the ford in the middle. Water slows everyone, so hold the crossings.",
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1220,
+     -40
+    ],
+    [
+     1170,
+     350
+    ],
+    [
+     1230,
+     700
+    ],
+    [
+     1180,
+     1060
+    ],
+    [
+     1220,
+     1440
+    ]
+   ],
+   "width": 80,
+   "bridges": [
+    [
+     1200,
+     480
+    ],
+    [
+     1200,
+     920
+    ]
+   ],
+   "fords": [
+    [
+     1230,
+     700
+    ]
+   ]
+  }
+ ]
+}

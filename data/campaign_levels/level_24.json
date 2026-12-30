@@ -1,0 +1,84 @@
+{
+ "number": 24,
+ "name": "The Drowned Fort",
+ "difficulty": "hard",
+ "budget": 3700,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "splitter",
+  "ranger",
+  "catapult"
+ ],
+ "stance": "mixed",
+ "theme": "meadow",
+ "reward": 620,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1010,
+     -40
+    ],
+    [
+     1080,
+     300
+    ],
+    [
+     1050,
+     700
+    ],
+    [
+     1080,
+     1100
+    ],
+    [
+     1010,
+     1440
+    ]
+   ],
+   "width": 80,
+   "bridges": [
+    [
+     1065,
+     420
+    ],
+    [
+     1065,
+     980
+    ]
+   ],
+   "fords": []
+  },
+  {
+   "type": "mud",
+   "x": 1300,
+   "y": 700,
+   "rx": 130,
+   "ry": 300
+  },
+  {
+   "type": "house",
+   "x": 1500,
+   "y": 430,
+   "w": 90,
+   "h": 80
+  },
+  {
+   "type": "house",
+   "x": 1500,
+   "y": 970,
+   "w": 90,
+   "h": 80
+  }
+ ],
+ "ambush": [],
+ "briefing": "First the bridges, then the mud, then the walls.",
+ "veteran": 0.46
+}

@@ -1,0 +1,66 @@
+{
+ "number": 14,
+ "name": "Ambush Trail",
+ "difficulty": "hard",
+ "budget": 2150,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "ranger",
+  "medic"
+ ],
+ "stance": "hold",
+ "theme": "jungle",
+ "reward": 400,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "jungle",
+   "x": 1140,
+   "y": 250,
+   "rx": 210,
+   "ry": 170
+  },
+  {
+   "type": "jungle",
+   "x": 1140,
+   "y": 1150,
+   "rx": 210,
+   "ry": 170
+  },
+  {
+   "type": "jungle",
+   "x": 1500,
+   "y": 700,
+   "rx": 120,
+   "ry": 220
+  },
+  {
+   "type": "rough",
+   "x": 1000,
+   "y": 700,
+   "rx": 140,
+   "ry": 200
+  }
+ ],
+ "ambush": [
+  {
+   "id": "ranger",
+   "count": 8,
+   "x": 1140,
+   "y": 250
+  },
+  {
+   "id": "infantry",
+   "count": 12,
+   "x": 1140,
+   "y": 1150
+  }
+ ],
+ "briefing": "The road looks empty. It is not.",
+ "veteran": 0.23
+}

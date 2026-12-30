@@ -1,0 +1,101 @@
+{
+ "number": 29,
+ "name": "Gates of the Citadel",
+ "difficulty": "hard",
+ "budget": 5040,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "commander",
+  "titan",
+  "catapult",
+  "frost_mage",
+  "medic"
+ ],
+ "stance": "hold",
+ "theme": "dusk",
+ "reward": 800,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1230,
+     -20
+    ],
+    [
+     1200,
+     210
+    ],
+    [
+     1240,
+     420
+    ]
+   ],
+   "width": 150
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1240,
+     980
+    ],
+    [
+     1200,
+     1190
+    ],
+    [
+     1230,
+     1420
+    ]
+   ],
+   "width": 150
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     1000,
+     -40
+    ],
+    [
+     960,
+     360
+    ],
+    [
+     1010,
+     700
+    ],
+    [
+     960,
+     1040
+    ],
+    [
+     1000,
+     1440
+    ]
+   ],
+   "width": 80,
+   "bridges": [
+    [
+     990,
+     560
+    ],
+    [
+     990,
+     840
+    ]
+   ],
+   "fords": []
+  }
+ ],
+ "ambush": [],
+ "briefing": "One gate, one river, no second chance. Bring everything.",
+ "veteran": 0.78
+}

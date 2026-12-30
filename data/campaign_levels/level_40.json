@@ -1,0 +1,94 @@
+{
+ "number": 40,
+ "name": "Admiral of the Deep",
+ "difficulty": "hard",
+ "budget": 6100,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "commander",
+  "titan",
+  "catapult",
+  "medic",
+  "assassin",
+  "ranger"
+ ],
+ "stance": "mixed",
+ "theme": "coast",
+ "reward": 1500,
+ "max_units": 230,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "river",
+   "points": [
+    [
+     1250,
+     -40
+    ],
+    [
+     1190,
+     320
+    ],
+    [
+     1260,
+     560
+    ]
+   ],
+   "width": 100,
+   "bridges": [
+    [
+     1200,
+     280
+    ]
+   ],
+   "fords": []
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     1260,
+     860
+    ],
+    [
+     1190,
+     1110
+    ],
+    [
+     1240,
+     1440
+    ]
+   ],
+   "width": 100,
+   "bridges": [
+    [
+     1200,
+     1120
+    ]
+   ],
+   "fords": []
+  },
+  {
+   "type": "hill",
+   "x": 1650,
+   "y": 700,
+   "rx": 160,
+   "ry": 220
+  },
+  {
+   "type": "jungle",
+   "x": 1010,
+   "y": 320,
+   "rx": 110,
+   "ry": 120
+  }
+ ],
+ "ambush": [],
+ "briefing": "The coast has one master left. Take the gap, or take the bridges.",
+ "veteran": 0.92
+}

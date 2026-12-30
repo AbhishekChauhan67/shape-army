@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "catapult"
+display_name = "Catapult"
+role = "Siege"
+description = "Hurls rocks over mountains and allies into crowds. Slow, and helpless up close."
+ability = "Area damage over walls"
+sort_order = 12
+shape = "trapezoid"
+radius = 13.0
+max_hp = 140.0
+speed = 32.0
+damage = 27.0
+attack_range = 370.0
+cooldown = 3.8
+detection = 420.0
+cost = 44
+unlock_level = 20
+cap = 4
+cap_every = 6
+branch = "ranged"
+ranged = true
+lobbed = true
+projectile_speed = 260.0
+splash = 40.0
+outline = 0.2

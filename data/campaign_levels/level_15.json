@@ -1,0 +1,67 @@
+{
+ "number": 15,
+ "name": "Blood Ridge",
+ "difficulty": "hard",
+ "budget": 2350,
+ "classes": [
+  "infantry",
+  "spearman",
+  "archer",
+  "cavalry",
+  "shield_guard",
+  "knight",
+  "berserker"
+ ],
+ "stance": "march",
+ "theme": "dust",
+ "reward": 430,
+ "obstacles": [],
+ "terrain": [
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1200,
+     -20
+    ],
+    [
+     1230,
+     180
+    ],
+    [
+     1180,
+     380
+    ]
+   ],
+   "width": 140
+  },
+  {
+   "type": "mountain",
+   "points": [
+    [
+     1180,
+     1020
+    ],
+    [
+     1230,
+     1200
+    ],
+    [
+     1200,
+     1420
+    ]
+   ],
+   "width": 140
+  },
+  {
+   "type": "hill",
+   "x": 980,
+   "y": 700,
+   "rx": 110,
+   "ry": 200
+  }
+ ],
+ "ambush": [],
+ "briefing": "Berserkers get worse as they bleed. Hold the hill and shoot them on the way in.",
+ "veteran": 0.26
+}
