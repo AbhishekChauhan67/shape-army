@@ -2,6 +2,8 @@
 
 A 2D strategy auto-battler for macOS. Every soldier is a geometric shape. Draw formations on the battlefield, give each one an order, press FIGHT and watch two armies fight.
 
+**[Download for macOS](https://github.com/AbhishekChauhan67/shape-army/releases/latest)** (Intel and Apple Silicon). See [Run](#run) for the first launch.
+
 ![A battle at a river crossing](docs/river.jpg)
 
 | Deploying | Upgrades |
@@ -50,7 +52,7 @@ In the campaign you cannot see hidden enemies either: "+?" beside the enemy coun
 
 ## Run
 
-**The app:** export it as described below, then open `builds/Shape Legion.app`. It is signed ad hoc and not notarized, so on another Mac the first launch needs approval in System Settings > Privacy & Security.
+**The app:** download the zip from [Releases](https://github.com/AbhishekChauhan67/shape-army/releases/latest), unzip it and move Shape Legion to Applications. The app is not notarized by Apple, so macOS blocks the first launch: try to open it once, then go to System Settings > Privacy & Security and click Open Anyway.
 
 **From source:** import `project.godot` in Godot and press F5, or run `tools/godot.sh 3600` (the number is a time limit in seconds; set `GODOT` if Godot is not at `/Applications/Godot_mono.app`).
 
